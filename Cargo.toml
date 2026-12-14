@@ -18,20 +18,20 @@ license-file = "LICENSE"
 
 [workspace.dependencies]
 # 0.14.2 baseline with the Karnot n-50 OS and Blockifier fork.
-starknet_api = { git = "https://github.com/karnotxyz/sequencer", rev = "97e8f456d8a83a63052845264226050b7de7d8d9", features = [
+starknet_api = { git = "https://github.com/karnotxyz/sequencer", rev = "a8449b6f53fbca370f7725ceaa53f87a298ede5f", features = [
   "testing",
 ] }
-starknet_os = { git = "https://github.com/karnotxyz/sequencer", rev = "97e8f456d8a83a63052845264226050b7de7d8d9", features = [
+starknet_os = { git = "https://github.com/karnotxyz/sequencer", rev = "a8449b6f53fbca370f7725ceaa53f87a298ede5f", features = [
   "testing",
 ] }
-blockifier = { git = "https://github.com/karnotxyz/sequencer", rev = "97e8f456d8a83a63052845264226050b7de7d8d9", features = [
+blockifier = { git = "https://github.com/karnotxyz/sequencer", rev = "a8449b6f53fbca370f7725ceaa53f87a298ede5f", features = [
   "testing",
   "reexecution",
 ] }
-starknet_patricia = { git = "https://github.com/karnotxyz/sequencer", rev = "97e8f456d8a83a63052845264226050b7de7d8d9", features = [
+starknet_patricia = { git = "https://github.com/karnotxyz/sequencer", rev = "a8449b6f53fbca370f7725ceaa53f87a298ede5f", features = [
   "testing",
 ] }
-shared_execution_objects = { git = "https://github.com/karnotxyz/sequencer", rev = "97e8f456d8a83a63052845264226050b7de7d8d9" }
+shared_execution_objects = { git = "https://github.com/karnotxyz/sequencer", rev = "a8449b6f53fbca370f7725ceaa53f87a298ede5f" }
 
 cairo-lang-starknet = "=2.17.0"
 cairo-lang-starknet-classes = "=2.17.0"
